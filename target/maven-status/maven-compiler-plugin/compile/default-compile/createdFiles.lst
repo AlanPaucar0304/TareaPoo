@@ -1,0 +1,16 @@
+ec\edu\espoch\tareapoo\Doctor.class
+ec\edu\espoch\tareapoo\Receta.class
+ec\edu\espoch\tareapoo\Administrador.class
+ec\edu\espoch\tareapoo\Farmacéutico.class
+ec\edu\espoch\tareapoo\Cita.class
+ec\edu\espoch\tareapoo\Medicamento.class
+ec\edu\espoch\tareapoo\Seguro.class
+ec\edu\espoch\tareapoo\Tratamiento.class
+ec\edu\espoch\tareapoo\HistorialMedico.class
+ec\edu\espoch\tareapoo\Laboratorio.class
+ec\edu\espoch\tareapoo\PruebaLaboratorio.class
+ec\edu\espoch\tareapoo\Reporte.class
+ec\edu\espoch\tareapoo\Recepcionista.class
+ec\edu\espoch\tareapoo\TareaPoo.class
+ec\edu\espoch\tareapoo\Diagnostico.class
+ec\edu\espoch\tareapoo\Paciente.class
